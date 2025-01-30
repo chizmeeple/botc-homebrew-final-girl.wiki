@@ -18,6 +18,7 @@
     * [Puppet Master](./Character%3APuppet-Master)
     * [Ritualist](./Character%3ARitualist)
     * [Scout](./Character%3AScout)
+    * [Seeker](./Character%3ASeeker)
     * [Shadow](./Character%3AShadow)
     * [Shapeshifter](./Character%3AShapeshifter)
     * [Sheriff](./Character%3ASheriff)
