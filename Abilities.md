@@ -6,6 +6,9 @@
 This is a summary of the characters and their abilities## Townsfolk
 
 ### Blacksmith
+[(More Info)](Character%3ABlacksmith)
+
+#### Character%3ABlacksmith
 
 <table border="0" width="100%">
     <tr>
@@ -15,6 +18,9 @@ This is a summary of the characters and their abilities## Townsfolk
 </table>
 
 ### Detective
+[(More Info)](Character%3ADetective)
+
+#### Character%3ADetective
 
 <table border="0" width="100%">
     <tr>
@@ -24,6 +30,9 @@ This is a summary of the characters and their abilities## Townsfolk
 </table>
 
 ### Eavesdropper
+[(More Info)](Character%3AEavesdropper)
+
+#### Character%3AEavesdropper
 
 <table border="0" width="100%">
     <tr>
@@ -33,6 +42,9 @@ This is a summary of the characters and their abilities## Townsfolk
 </table>
 
 ### Final Girl
+[(More Info)](Character%3AFinal-Girl)
+
+#### Character%3AFinal-Girl
 
 <table border="0" width="100%">
     <tr>
@@ -42,6 +54,9 @@ This is a summary of the characters and their abilities## Townsfolk
 </table>
 
 ### Historian
+[(More Info)](Character%3AHistorian)
+
+#### Character%3AHistorian
 
 <table border="0" width="100%">
     <tr>
@@ -51,6 +66,9 @@ This is a summary of the characters and their abilities## Townsfolk
 </table>
 
 ### Journalist
+[(More Info)](Character%3AJournalist)
+
+#### Character%3AJournalist
 
 <table border="0" width="100%">
     <tr>
@@ -60,6 +78,9 @@ This is a summary of the characters and their abilities## Townsfolk
 </table>
 
 ### Martyr
+[(More Info)](Character%3AMartyr)
+
+#### Character%3AMartyr
 
 <table border="0" width="100%">
     <tr>
@@ -69,6 +90,9 @@ This is a summary of the characters and their abilities## Townsfolk
 </table>
 
 ### Medium
+[(More Info)](Character%3AMedium)
+
+#### Character%3AMedium
 
 <table border="0" width="100%">
     <tr>
@@ -78,6 +102,9 @@ This is a summary of the characters and their abilities## Townsfolk
 </table>
 
 ### Ritualist
+[(More Info)](Character%3ARitualist)
+
+#### Character%3ARitualist
 
 <table border="0" width="100%">
     <tr>
@@ -87,6 +114,9 @@ This is a summary of the characters and their abilities## Townsfolk
 </table>
 
 ### Scout
+[(More Info)](Character%3AScout)
+
+#### Character%3AScout
 
 <table border="0" width="100%">
     <tr>
@@ -96,6 +126,9 @@ This is a summary of the characters and their abilities## Townsfolk
 </table>
 
 ### Seeker
+[(More Info)](Character%3ASeeker)
+
+#### Character%3ASeeker
 
 <table border="0" width="100%">
     <tr>
@@ -105,6 +138,9 @@ This is a summary of the characters and their abilities## Townsfolk
 </table>
 
 ### Survivor
+[(More Info)](Character%3ASurvivor)
+
+#### Character%3ASurvivor
 
 <table border="0" width="100%">
     <tr>
@@ -114,6 +150,9 @@ This is a summary of the characters and their abilities## Townsfolk
 </table>## Outsider
 
 ### Drifter
+[(More Info)](Character%3ADrifter)
+
+#### Character%3ADrifter
 
 <table border="0" width="100%">
     <tr>
@@ -123,6 +162,9 @@ This is a summary of the characters and their abilities## Townsfolk
 </table>
 
 ### Misfit
+[(More Info)](Character%3AMisfit)
+
+#### Character%3AMisfit
 
 <table border="0" width="100%">
     <tr>
@@ -132,6 +174,9 @@ This is a summary of the characters and their abilities## Townsfolk
 </table>
 
 ### Sheriff
+[(More Info)](Character%3ASheriff)
+
+#### Character%3ASheriff
 
 <table border="0" width="100%">
     <tr>
@@ -141,6 +186,9 @@ This is a summary of the characters and their abilities## Townsfolk
 </table>
 
 ### Smitten
+[(More Info)](Character%3ASmitten)
+
+#### Character%3ASmitten
 
 <table border="0" width="100%">
     <tr>
@@ -150,6 +198,9 @@ This is a summary of the characters and their abilities## Townsfolk
 </table>## Minion
 
 ### Frightener
+[(More Info)](Character%3AFrightener)
+
+#### Character%3AFrightener
 
 <table border="0" width="100%">
     <tr>
@@ -159,6 +210,9 @@ This is a summary of the characters and their abilities## Townsfolk
 </table>
 
 ### Shadow
+[(More Info)](Character%3AShadow)
+
+#### Character%3AShadow
 
 <table border="0" width="100%">
     <tr>
@@ -168,6 +222,9 @@ This is a summary of the characters and their abilities## Townsfolk
 </table>
 
 ### Shapeshifter
+[(More Info)](Character%3AShapeshifter)
+
+#### Character%3AShapeshifter
 
 <table border="0" width="100%">
     <tr>
@@ -177,6 +234,9 @@ This is a summary of the characters and their abilities## Townsfolk
 </table>
 
 ### Whisperer
+[(More Info)](Character%3AWhisperer)
+
+#### Character%3AWhisperer
 
 <table border="0" width="100%">
     <tr>
@@ -186,6 +246,9 @@ This is a summary of the characters and their abilities## Townsfolk
 </table>## Demon
 
 ### Big Bad Wolf
+[(More Info)](Character%3ABig-Bad-Wolf)
+
+#### Character%3ABig-Bad-Wolf
 
 <table border="0" width="100%">
     <tr>
@@ -195,6 +258,9 @@ This is a summary of the characters and their abilities## Townsfolk
 </table>
 
 ### Dream Doctor
+[(More Info)](Character%3ADream-Doctor)
+
+#### Character%3ADream-Doctor
 
 <table border="0" width="100%">
     <tr>
@@ -204,6 +270,9 @@ This is a summary of the characters and their abilities## Townsfolk
 </table>
 
 ### Poltergeist
+[(More Info)](Character%3APoltergeist)
+
+#### Character%3APoltergeist
 
 <table border="0" width="100%">
     <tr>
@@ -213,6 +282,9 @@ This is a summary of the characters and their abilities## Townsfolk
 </table>
 
 ### Puppet Master
+[(More Info)](Character%3APuppet-Master)
+
+#### Character%3APuppet-Master
 
 <table border="0" width="100%">
     <tr>
