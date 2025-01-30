@@ -90,6 +90,15 @@
                 </tr>
             </table>
 
+### Seeker
+
+<table>
+                <tr>
+                    <td><img src="https://raw.githubusercontent.com/chizmw/botc-homebrew-final-girl/refs/heads/main/images/character/seeker_G.png" alt="Seeker" height="80"></td>
+                    <td>Each night, choose a player and a Good character. If the chosen player matches the chosen character, that player learns your character. When you make your third incorrect guess, you become Drunk until the end of the game.</td>
+                </tr>
+            </table>
+
 ### Survivor
 
 <table>
