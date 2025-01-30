@@ -35,7 +35,7 @@
 
 
 
-## Example 1
+### Example 1
 
 - **Night 1:** The Seeker chooses the Empath and decides to guess 'Empath'. If correct, the Empath learns the Seeker's character. If incorrect, the Seeker gets a reminder for their first incorrect guess.
 
