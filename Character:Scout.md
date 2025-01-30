@@ -16,7 +16,7 @@ Team: Townsfolk
   </td>
 
   <td width="130">
-    <img src="https://raw.githubusercontent.com/chizmw/botc-homebrew-final-girl/refs/heads/main/images/character/scout_G.png" height="100px" />
+    <img src="https://raw.githubusercontent.com/chizmw/botc-homebrew-final-girl/refs/heads/main/images/character/scout_G.png" alt="Scout" title="Scout height="100px" />
   </td>
 </tr>
 </table>

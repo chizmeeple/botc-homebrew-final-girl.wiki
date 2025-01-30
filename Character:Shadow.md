@@ -16,7 +16,7 @@ Team: Minion
   </td>
 
   <td width="130">
-    <img src="https://raw.githubusercontent.com/chizmw/botc-homebrew-final-girl/refs/heads/main/images/character/shadow_E.png" height="100px" />
+    <img src="https://raw.githubusercontent.com/chizmw/botc-homebrew-final-girl/refs/heads/main/images/character/shadow_E.png" alt="Shadow" title="Shadow height="100px" />
   </td>
 </tr>
 </table>

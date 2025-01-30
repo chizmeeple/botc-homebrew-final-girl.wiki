@@ -16,7 +16,7 @@ Team: Demon
   </td>
 
   <td width="130">
-    <img src="https://raw.githubusercontent.com/chizmw/botc-homebrew-final-girl/refs/heads/main/images/character/poltergeist_E.png" height="100px" />
+    <img src="https://raw.githubusercontent.com/chizmw/botc-homebrew-final-girl/refs/heads/main/images/character/poltergeist_E.png" alt="Poltergeist" title="Poltergeist height="100px" />
   </td>
 </tr>
 </table>

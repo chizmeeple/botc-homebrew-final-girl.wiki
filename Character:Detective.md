@@ -16,7 +16,7 @@ Team: Townsfolk
   </td>
 
   <td width="130">
-    <img src="https://raw.githubusercontent.com/chizmw/botc-homebrew-final-girl/refs/heads/main/images/character/detective_G.png" height="100px" />
+    <img src="https://raw.githubusercontent.com/chizmw/botc-homebrew-final-girl/refs/heads/main/images/character/detective_G.png" alt="Detective" title="Detective height="100px" />
   </td>
 </tr>
 </table>

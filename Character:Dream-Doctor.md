@@ -16,7 +16,7 @@ Team: Demon
   </td>
 
   <td width="130">
-    <img src="https://raw.githubusercontent.com/chizmw/botc-homebrew-final-girl/refs/heads/main/images/character/dream-doctor_E.png" height="100px" />
+    <img src="https://raw.githubusercontent.com/chizmw/botc-homebrew-final-girl/refs/heads/main/images/character/dream-doctor_E.png" alt="Dream Doctor" title="Dream Doctor height="100px" />
   </td>
 </tr>
 </table>

@@ -16,7 +16,7 @@ Team: Outsider
   </td>
 
   <td width="130">
-    <img src="https://raw.githubusercontent.com/chizmw/botc-homebrew-final-girl/refs/heads/main/images/character/misfit_G.png" height="100px" />
+    <img src="https://raw.githubusercontent.com/chizmw/botc-homebrew-final-girl/refs/heads/main/images/character/misfit_G.png" alt="Misfit" title="Misfit height="100px" />
   </td>
 </tr>
 </table>

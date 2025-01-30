@@ -16,7 +16,7 @@ Team: Demon
   </td>
 
   <td width="130">
-    <img src="https://raw.githubusercontent.com/chizmw/botc-homebrew-final-girl/refs/heads/main/images/character/big-bad-wolf_E.png" height="100px" />
+    <img src="https://raw.githubusercontent.com/chizmw/botc-homebrew-final-girl/refs/heads/main/images/character/big-bad-wolf_E.png" alt="Big Bad Wolf" title="Big Bad Wolf height="100px" />
   </td>
 </tr>
 </table>

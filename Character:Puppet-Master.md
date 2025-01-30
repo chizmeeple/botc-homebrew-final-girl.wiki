@@ -16,7 +16,7 @@ Team: Demon
   </td>
 
   <td width="130">
-    <img src="https://raw.githubusercontent.com/chizmw/botc-homebrew-final-girl/refs/heads/main/images/character/puppet-master_E.png" height="100px" />
+    <img src="https://raw.githubusercontent.com/chizmw/botc-homebrew-final-girl/refs/heads/main/images/character/puppet-master_E.png" alt="Puppet Master" title="Puppet Master height="100px" />
   </td>
 </tr>
 </table>
