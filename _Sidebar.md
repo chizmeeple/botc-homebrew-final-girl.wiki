@@ -1,5 +1,6 @@
   * [Home](./Home)
   * [Abilities](./Abilities)
+  * [Assets](./Assets)
   * Character
     * [Big Bad Wolf](./Character%3ABig-Bad-Wolf)
     * [Blacksmith](./Character%3ABlacksmith)
