@@ -9,7 +9,7 @@ This is a summary of the characters and their abilities
 
 ### Blacksmith
 
-> Each night, choose a player. If they are Evil, you learn one of the in-play Evil characters. If they are Good, you learn nothing. You may only learn each Evil character once.
+> Each night, choose a living player. If they are Evil, you learn one of the in-play Evil characters. If they are Good, you learn nothing. You may only learn each Evil character once.
 
 
 [(More Info)](Character%3ABlacksmith)
@@ -85,6 +85,15 @@ This is a summary of the characters and their abilities
 
 
 [(More Info)](Character%3ARitualist)
+
+
+
+### Scholar
+
+> Each night*, choose two characters. You learn if at least one of these characters is in play.
+
+
+[(More Info)](Character%3AScholar)
 
 
 
