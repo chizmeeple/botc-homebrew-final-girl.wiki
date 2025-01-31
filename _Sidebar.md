@@ -1,5 +1,6 @@
   * [Home](./Home)
   * [Abilities](./Abilities)
+  * [Character Sheets](./Character Sheets)
   * Character
     * [Big Bad Wolf](./Character%3ABig-Bad-Wolf)
     * [Blacksmith](./Character%3ABlacksmith)
@@ -26,6 +27,5 @@
     * [Smitten](./Character%3ASmitten)
     * [Survivor](./Character%3ASurvivor)
     * [Whisperer](./Character%3AWhisperer)
-  * [Character_Sheets](./Character_Sheets)
   * [Feedback](./Feedback)
 
