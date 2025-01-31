@@ -17,6 +17,7 @@
     * [Poltergeist](./Character%3APoltergeist)
     * [Puppet Master](./Character%3APuppet-Master)
     * [Ritualist](./Character%3ARitualist)
+    * [Scholar](./Character%3AScholar)
     * [Scout](./Character%3AScout)
     * [Seeker](./Character%3ASeeker)
     * [Shadow](./Character%3AShadow)
